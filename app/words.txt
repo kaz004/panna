@@ -1,0 +1,600 @@
+# Panna's word list. It lets a question in one language find text written in another.
+# One idea on each line:  English words | Hindi words | Hindi words typed in English letters
+# You can add your own words at the end of this part, such as your products. Restart Panna afterwards.
+hostel|छात्रावास हॉस्टल|chhatravas chatravas chhatrawas
+fee fees charge charges tuition|शुल्क फीस फ़ीस|shulk fees fee phees fess
+library|पुस्तकालय लाइब्रेरी|pustakalaya pustakalay
+book books|किताब पुस्तक|kitab kitaab pustak
+admission admissions enrolment|प्रवेश दाखिला एडमिशन|pravesh dakhila admission addmission admision admishan
+apply application applications applying|आवेदन|avedan aavedan form
+last final closing deadline|अंतिम आखिरी|last antim aakhri akhri
+date dates|तिथि तारीख तारीख़ दिनांक|tarikh taarikh tareekh tithi date
+exam exams examination examinations test|परीक्षा|pariksha exam paper
+result results|परिणाम रिजल्ट|parinam result
+attendance|उपस्थिति हाजिरी|upasthiti hajri haziri attendance
+student students|छात्र छात्रा विद्यार्थी|chhatra chatra vidyarthi student students
+teacher teachers faculty|शिक्षक अध्यापक|shikshak adhyapak teacher
+principal|प्राचार्य प्रधानाचार्य|pracharya principal
+course courses|पाठ्यक्रम कोर्स|pathyakram course
+scholarship scholarships|छात्रवृत्ति|chhatravritti chatravritti scholarship
+discount concession rebate waiver|छूट रियायत|chhoot chhut chut discount
+certificate certificates|प्रमाण प्रमाणपत्र|pramanpatra praman certificate
+document documents papers|दस्तावेज दस्तावेज़ कागजात कागज़ात कागज|dastavej dastavez dastawej kagaz kaagaz kagaj kagzat document documents
+marksheet marksheets|अंकसूची अंकपत्र मार्कशीट|marksheet ankpatra
+bus|बस|bus
+fare rent|किराया|kiraya bhada
+room rooms|कमरा कमरे कक्ष|kamra kamre room
+guest guests visitor visitors|अतिथि अतिथियों मेहमान|mehman atithi guest guests
+food mess meal meals canteen|भोजन खाना मेस कैंटीन|khana bhojan mess canteen
+fine penalty|जुर्माना दंड अर्थदंड|jurmana fine
+late delay delayed after beyond overdue|लेट विलंब देरी बाद|late der deri
+refund refunds return returned returns|वापसी वापस रिफंड लौटाना लौटा|wapas wapasi vapas wapis vapis waapas lautana lauta refund return
+exchange replace replaced replacement|बदल बदलना बदली|badal badalna badlana badli badalwana badalwa exchange
+price prices cost costs rate rates|कीमत क़ीमत मूल्य दाम दर|kimat keemat qeemat daam dam price
+money amount payment pay paid|राशि पैसा पैसे भुगतान|paisa paise rakam payment
+salary wage|वेतन|vetan salary
+time timing timings hours|समय बजे|samay baje time timing
+day days daily everyday|दिन दिनों दैनिक प्रतिदिन रोज रोजाना|din dino dinon day days roz roj rozana daily
+week weeks weekly|सप्ताह साप्ताहिक|hafta hafte week weekly saptahik
+month months monthly|माह महीने मासिक|mahina mahine month
+year years annual yearly|वर्ष साल वार्षिक|saal sal varsh year
+open opens opening|खुला खुलता खुलती खुली|khulta khulti khula khuli open
+close closed closes closing|बंद|band close
+start starts begin begins leave leaves depart runs|शुरू प्रारंभ चलती चलता|shuru chalti chalta start
+holiday holidays vacation vacations|छुट्टी अवकाश|chhutti chutti chhuti chuti avkash holiday
+sunday|रविवार|ravivar itwar sunday
+rule rules|नियम|niyam rule rules
+allowed permission permitted allow|अनुमति|anumati allowed
+banned prohibited forbidden|वर्जित मना निषेध|mana varjit
+age|आयु उम्र|umar umra aayu age
+seat seats|सीट|seat seats
+girl girls female women|लड़की छात्राओं महिला|ladki mahila girls
+boy boys male|लड़का लड़के|ladka ladke boys
+address|पता|pata address adress
+phone mobile contact|फोन दूरभाष मोबाइल संपर्क|phone mobile contact
+shop store|दुकान|dukan dukaan shop
+goods product products item items|सामान माल वस्तु उत्पाद|saman samaan saaman saamaan maal
+warranty guarantee|वारंटी गारंटी|warranty waranti warrenty guarantee garanti
+bill invoice receipt|बिल रसीद|bill raseed rasid
+damaged damage defective defect defects broken breakage faulty|खराब ख़राब टूटा टूट|kharab kharaab toota tuta tut toot
+delivery deliver delivered delivers shipping shipped shipment parcel dispatch dispatched|डिलीवरी पार्सल|delivery dilivery delivry parcel
+station|स्टेशन|station
+heater heaters|हीटर|heater
+photo photos photograph photographs|फोटो|photo photos
+income|आय|aay income
+caste|जाति|jaati jati
+founded established founder|स्थापना स्थापित संस्थापक|sthapna
+population|जनसंख्या आबादी|jansankhya aabadi
+built made|निर्माण बनवाया बना|bana banaya banwaya
+name names|नाम|naam nam
+bcom|बीकॉम|bcom
+bsc|बीएससी|bsc
+ba|बीए|ba
+bca|बीसीए|bca
+bba|बीबीए|bba
+btech|बीटेक|btech
+bed|बीएड|bed
+llb|एलएलबी|llb
+mcom|एमकॉम|mcom
+msc|एमएससी|msc
+ma|एमए|ma
+mca|एमसीए|mca
+mba|एमबीए|mba
+mtech|एमटेक|mtech
+phd|पीएचडी|phd
+diploma|डिप्लोमा|diploma
+gym gymnasium|जिम व्यायामशाला|gym jim
+sports games|खेल|khel sports
+uniform dress|वर्दी यूनिफॉर्म ड्रेस|uniform vardi dress
+medical health|चिकित्सा मेडिकल स्वास्थ्य|medical chikitsa
+marks score|अंक|ank marks
+percent percentage|प्रतिशत|pratishat percent
+eligibility eligible qualification|पात्रता योग्यता|patrata yogyata eligibility
+reservation quota|आरक्षण|aarakshan arakshan reservation
+office|कार्यालय|karyalay daftar office
+parent parents guardian|अभिभावक|abhibhavak parents
+free|मुफ्त निशुल्क निःशुल्क|muft free
+instalment instalments installment installments emi|किस्त किश्त|kist kisht emi
+tax gst|कर जीएसटी|gst tax
+repair repairs repaired repairing service servicing serviced|मरम्मत सर्विस|marammat repair service
+colour color colours colors|रंग|rang color
+size sizes|साइज आकार|size
+place location where|स्थान जगह|jagah sthan
+lost lose loss losing missing|खो गुम|kho gum gumm
+buy bought buying purchase purchased|खरीद ख़रीद खरीदा खरीदने|kharid kharida kharidne khareed
+sell sold selling sale sales|बिक्री बेच बेचना|bikri bech bechna
+customer customers buyer|ग्राहक|grahak customer
+order orders ordered|ऑर्डर|order
+cancel cancelled cancellation|रद्द कैंसिल|cancel radd
+install installed installation installing|इंस्टॉल इंस्टॉलेशन|install installation
+transport transportation freight courier|परिवहन ढुलाई|dhulai transport
+clean cleaning cleaned wash washing rinse|साफ सफाई धोना धोने|saaf safai dhona dhone dho
+water|पानी जल|pani paani
+motor|मोटर|motor
+jar jars|जार|jar
+part parts spare component components|पुर्जा पुर्जे पार्ट|purja purje part
+maintenance amc|रखरखाव एएमसी|rakhrakhav maintenance amc
+technician engineer mechanic|तकनीशियन मैकेनिक|technician mistri mechanic
+centre center centres centers branch branches|केंद्र सेंटर शाखा|kendra centre center shakha
+support helpline care|सहायता हेल्पलाइन मदद|helpline sahayata madad
+complaint complaints|शिकायत|shikayat complaint
+register registered registration|पंजीकरण रजिस्टर रजिस्ट्रेशन|panjikaran register registration
+email mail|ईमेल|email mail
+website online portal|वेबसाइट ऑनलाइन|website online
+offer offers scheme schemes|ऑफर योजना|offer yojana scheme
+stock|स्टॉक|stock
+cash|नकद कैश|nakad cash
+length|लंबाई लंबा|lambai lamba lambi
+weight|वजन भार|vajan wajan
+capacity litre litres liter|क्षमता लीटर|kshamta litre capacity
+speed|गति स्पीड|speed gati
+electricity voltage volt volts|बिजली वोल्टेज|bijli voltage
+hot heat heated|गर्म गरम|garam garm
+home house household domestic residential|घर घरेलू|ghar gharelu
+move moving shift shifting relocation|शिफ्ट|shift
+use operate operating operation|उपयोग इस्तेमाल प्रयोग|istemal istemaal upyog
+valid validity expiry expire expires expired|वैध वैधता|validity valid expiry
+cover covers covered coverage|कवर शामिल|cover shamil
+court courts dispute disputes jurisdiction|न्यायालय अदालत विवाद|adalat court
+company manufacturer manufactured|कंपनी निर्माता|company
+wifi internet broadband|वाईफाई वाई-फाई इंटरनेट|wifi wi-fi internet
+computer computers|कंप्यूटर|computer
+lab labs laboratory laboratories|प्रयोगशाला लैब|lab prayogshala
+warden|वार्डन अधीक्षक|warden
+matron|मैट्रन|matron
+doctor doctors physician|डॉक्टर चिकित्सक|doctor daktar
+hospital clinic|अस्पताल चिकित्सालय|aspatal haspatal hospital
+medicine medicines|दवा दवाई दवाइयां|dawa dawai davai dava
+ill illness sick sickness disease|बीमारी बीमार रोग|bimari bimar beemari beemar
+vehicle vehicles car cars bike bikes motorcycle scooter|वाहन गाड़ी मोटरसाइकिल|gaadi gadi gaari vahan bike car
+parking park parked|पार्किंग पार्क|parking park
+iron ironing|इस्त्री प्रेस|istri istiri press
+camera cameras video videos filming|कैमरा कैमरे वीडियो फिल्मांकन|camera video
+cooler coolers|कूलर|cooler
+fan fans|पंखा पंखे|pankha pankhe fan
+kettle|केतली केटल|kettle ketli
+cook cooking|पकाना पकाने|pakana pakane
+winter winters|सर्दी सर्दियों शीतकालीन जाड़ा|sardi sardiyo sardiyon thand
+summer summers|गर्मी गर्मियों ग्रीष्मकालीन ग्रीष्म|garmi garmiyo garmiyon
+morning|सुबह प्रातः|subah subeh morning
+evening|शाम सायं|sham shaam evening
+night nights|रात रात्रि|raat night
+afternoon noon|दोपहर|dopahar dopehar
+breakfast|नाश्ता|nashta breakfast
+dinner|रात्रिभोज डिनर|dinner
+lunch|लंच|lunch
+clothes cloth garment garments laundry|कपड़े कपड़ा वस्त्र धुलाई लॉन्ड्री|kapde kapda kapade kapre laundry
+bring carry|लाना लाने लाएं|lana laana lekar
+deposit deposited submit submitted|जमा|jama jma
+caution|सावधानी कॉशन|caution
+security guard guards|सुरक्षा गार्ड चौकीदार|suraksha guard chowkidar security
+inch inches|इंच|inch
+cctv surveillance|सीसीटीवी निगरानी|cctv
+gate door|गेट द्वार फाटक दरवाजा|gate darwaza
+identity id|पहचान आईडी|pehchan pahchan id
+card cards|कार्ड|card
+smoking smoke cigarette cigarettes tobacco|धूम्रपान सिगरेट तंबाकू तम्बाकू|cigarette sigret tambaku smoking
+alcohol liquor|शराब मदिरा|sharab daru alcohol
+drugs narcotics intoxicants|नशा नशीले मादक|nasha drugs
+ragging|रैगिंग|ragging
+pet pets animal animals dog cat|पालतू जानवर कुत्ता|paltu janwar kutta
+noise loud music|शोर संगीत|shor music gana
+bed beds mattress|बिस्तर गद्दा बेड पलंग|bistar gadda bed palang
+blanket quilt pillow bedding|कंबल रजाई तकिया|kambal razai takiya
+furniture table chair|फर्नीचर मेज कुर्सी|furniture mez kursi
+cupboard almirah wardrobe locker lockers|अलमारी लॉकर|almari almirah locker
+key keys lock|चाबी ताला|chabi chaabi tala
+jewellery jewelry gold valuables|आभूषण गहने कीमती|gehne jewellery
+bank|बैंक|bank
+cheque draft|चेक ड्राफ्ट|cheque draft
+account|खाता खाते|khata account
+upi|यूपीआई|upi
+loan|ऋण लोन कर्ज|loan karz karj
+interest|ब्याज|byaj interest
+insurance|बीमा|bima insurance
+interview|साक्षात्कार इंटरव्यू|interview
+merit|मेरिट|merit
+list lists|सूची लिस्ट|list soochi suchi
+waiting waitlist|प्रतीक्षा|waiting
+migration transfer|स्थानांतरण माइग्रेशन|migration transfer
+syllabus|पाठ्यक्रम सिलेबस|syllabus
+semester semesters|सेमेस्टर|semester
+session|सत्र|session satra
+class classes lecture lectures|कक्षा क्लास व्याख्यान|class kaksha
+practical practicals|प्रायोगिक प्रैक्टिकल|practical
+placement placements job jobs recruitment employment|प्लेसमेंट नौकरी रोजगार|naukri placement job rozgar
+training internship|प्रशिक्षण इंटर्नशिप|training internship
+swimming pool|तैराकी स्विमिंग|swimming
+ground playground field|मैदान|maidan ground
+hall auditorium|हॉल सभागार|hall
+owner proprietor|मालिक स्वामी|malik owner
+manager|प्रबंधक मैनेजर|manager
+staff employee employees worker workers|कर्मचारी स्टाफ|karmchari staff
+wholesale bulk|थोक|thok wholesale bulk
+retail|खुदरा फुटकर|retail
+gift gifts|उपहार गिफ्ट|gift uphar tohfa
+coupon coupons voucher vouchers|कूपन वाउचर|coupon voucher
+member members membership|सदस्य सदस्यता|sadasya member membership
+packet pack packaging package box boxes|पैकेट पैकिंग डिब्बा पैकेज|packet packing dibba
+ingredients|सामग्री|samagri
+vegetarian veg|शाकाहारी|shakahari veg
+quantity|मात्रा|matra quantity
+minimum least|न्यूनतम|minimum nyuntam
+maximum limit|अधिकतम सीमा|maximum adhiktam limit
+distance far km kilometre kilometres kilometer kilometers|दूरी दूर किलोमीटर किमी|doori duri dur km
+near nearest nearby|निकट पास नजदीक निकटतम समीप|paas nazdeek najdik nikat
+city town|शहर नगर|shehar shahar city
+village|गांव गाँव ग्राम|gaon gaanv
+district|जिला जनपद|jila zila
+road street|सड़क मार्ग|sadak road
+floor storey|मंजिल तल|manzil manjil floor
+building|भवन इमारत बिल्डिंग|building imarat
+bathroom toilet washroom|शौचालय बाथरूम स्नानघर|toilet bathroom shauchalay
+kitchen|रसोई किचन|rasoi kitchen
+garden|उद्यान बगीचा|bagicha garden
+signature sign signed signatures|हस्ताक्षर|hastakshar sign signature
+stamp seal|मुहर मोहर स्टाम्प|mohar stamp
+affidavit|शपथ हलफनामा|affidavit shapath halafnama
+undertaking|वचनबद्धता वचन|undertaking
+domicile residence resident|निवास निवासी|niwas nivas domicile
+aadhaar aadhar|आधार|aadhar adhar aadhaar
+passport|पासपोर्ट|passport
+birth|जन्म|janam janm birth
+marriage married wedding|विवाह शादी|shaadi shadi vivah
+father|पिता|pita papa father
+mother|माता माँ|mummy mother
+brother|भाई|bhai
+sister|बहन|behen behan bahan
+child children kid kids|बच्चा बच्चे बच्चों|bachcha bacha bachche bache bacche bachon
+family|परिवार|parivar family
+disabled handicapped disability pwd|दिव्यांग विकलांग|divyang viklang handicapped
+senior elderly|वरिष्ठ बुजुर्ग|senior
+sc|एससी अनुसूचित|sc
+obc|ओबीसी पिछड़ा|obc
+foreign foreigner foreigners international|विदेशी|videshi foreign
+police|पुलिस|police
+punishment punished expelled expulsion|सजा दंड निष्कासन निष्कासित|saza nikal nishkasan
+emergency|आपातकाल आपातकालीन आपात इमरजेंसी|emergency
+accident|दुर्घटना|durghatna accident
+fire|आग|aag fire
+meeting|बैठक मीटिंग|baithak meeting
+committee|समिति कमेटी|samiti committee
+president chairman chairperson|अध्यक्ष|adhyaksh president
+secretary|सचिव|sachiv secretary
+department departments|विभाग|vibhag department
+university|विश्वविद्यालय यूनिवर्सिटी|university vishwavidyalaya
+college|महाविद्यालय कॉलेज|college mahavidyalaya
+school|विद्यालय स्कूल|school vidyalaya
+notice circular|सूचना नोटिस परिपत्र|notice suchna
+absent absence|अनुपस्थित अनुपस्थिति|absent
+monday|सोमवार|somvar somwar
+tuesday|मंगलवार|mangalvar mangalwar
+wednesday|बुधवार|budhvar budhwar
+thursday|गुरुवार बृहस्पतिवार|guruvar guruwar
+friday|शुक्रवार|shukravar shukrawar
+saturday|शनिवार|shanivar shaniwar
+festival festivals|त्योहार पर्व उत्सव|tyohar festival
+bicycle cycle|साइकिल|cycle saikil
+tv television|टीवी टेलीविजन|tv
+ac airconditioned|एसी वातानुकूलित|ac
+led|एलईडी|led
+atm|एटीएम|atm
+language languages medium|भाषा माध्यम|bhasha bhasa madhyam medium
+newspaper newspapers|अखबार समाचारपत्र|akhbar akhbaar newspaper
+magazine magazines journal journals|पत्रिका पत्रिकाएं|patrika magazine
+prayer worship temple|पूजा प्रार्थना मंदिर|puja pooja prarthana mandir
+work job works|काम कार्य नौकरी|kaam job
+study studies studying|पढ़ाई अध्ययन|padhai padai
+teaching teach taught|शिक्षण पढ़ाना|padhana
+new latest|नया नई नए नवीन|naya nayi naye nai
+old|पुराना पुरानी पुराने|purana purani purane
+change changes changed modify|बदलाव बदल परिवर्तन बदला|badlav parivartan change
+write written|लिखित लिखना|likhit likhna
+drink drinking|पीना पीने पेय|peena pina peene
+trip tour excursion|भ्रमण यात्रा दौरा|yatra trip tour
+travel journey|यात्रा सफर|yatra safar
+train railway|ट्रेन रेल|train rail
+ticket tickets|टिकट|ticket tikat
+metro|मेट्रो|metro
+taxi rickshaw auto cab|टैक्सी रिक्शा ऑटो|auto rickshaw taxi
+government govt|सरकार सरकारी शासन|sarkar sarkari
+private|निजी प्राइवेट|niji private
+law legal|कानून विधि अधिनियम|kanoon kanun
+minister|मंत्री|mantri
+election elections vote voting|चुनाव मतदान|chunav vote matdan
+award awards prize prizes|पुरस्कार इनाम|puraskar inam prize
+competition contest|प्रतियोगिता|pratiyogita competition
+cultural culture|सांस्कृतिक संस्कृति|sanskritik
+dance|नृत्य डांस|nritya dance
+ncc|एनसीसी|ncc
+nss|एनएसएस|nss
+yoga|योग योगा|yog yoga
+science|विज्ञान साइंस|vigyan science
+commerce|वाणिज्य कॉमर्स|vanijya commerce
+arts humanities|कला|kala arts
+mathematics maths math|गणित|ganit maths
+history|इतिहास|itihas history
+geography|भूगोल|bhugol geography
+english|अंग्रेजी इंग्लिश|angrezi english
+hindi|हिंदी हिन्दी|hindi
+economics|अर्थशास्त्र|arthshastra economics
+physics|भौतिक भौतिकी|physics bhautik
+chemistry|रसायन|chemistry rasayan
+subject subjects|विषय|vishay subject
+degree degrees|डिग्री उपाधि|degree upadhi
+graduate graduation undergraduate|स्नातक|snatak graduation
+postgraduate pg|स्नातकोत्तर पीजी|snatakottar pg
+research|शोध अनुसंधान|shodh research
+project projects|परियोजना प्रोजेक्ट|project pariyojna
+question questions|प्रश्न सवाल|prashn sawal
+pass passed passing|उत्तीर्ण पास|pass uttirn
+fail failed|अनुत्तीर्ण फेल|fail
+leave leaving left quit withdraw|छोड़ना छोड़|chodna chhodna chod
+accommodation stay lodging|आवास|awas aavas
+lift elevator|लिफ्ट|lift
+stairs staircase|सीढ़ी सीढ़ियां|seedhi
+roof terrace|छत|chhat
+wall walls|दीवार दीवारों|deewar diwar
+light lights bulb|लाइट बत्ती|light batti
+generator inverter|जनरेटर इन्वर्टर|generator inverter
+geyser|गीजर|geyser
+fridge refrigerator|फ्रिज रेफ्रिजरेटर|fridge
+microwave|माइक्रोवेव|microwave
+machine machines|मशीन|machine
+laptop laptops|लैपटॉप|laptop
+charger charging|चार्जर|charger
+recharge|रिचार्ज|recharge
+print printout photocopy xerox|फोटोकॉपी प्रिंट छायाप्रति|print photocopy xerox
+parlour salon barber|पार्लर सैलून नाई|salon parlour
+market|बाजार मार्केट|bazar bazaar market
+hotel restaurant|होटल रेस्तरां|hotel
+tea coffee|चाय कॉफी|chai coffee
+milk|दूध|doodh dudh
+special|विशेष|vishesh special
+diet|आहार|aahar diet
+vaccination vaccine|टीकाकरण टीका|tika vaccine
+ambulance|एम्बुलेंस|ambulance
+harassment|उत्पीड़न|utpidan harassment
+counselling counseling|परामर्श काउंसलिंग|counselling
+donation donate|दान|daan donation
+rain weather|बारिश वर्षा मौसम|barish mausam
+tree trees plant plants|पेड़ पौधा पौधे वृक्ष|ped paudha
+king|राजा|raja king
+queen|रानी|rani queen
+death died|मृत्यु निधन|mrityu
+daughter|पुत्री बेटी|beti putri
+son|पुत्र बेटा|beta putra
+friend friends|मित्र दोस्त|dost mitra
+relative relatives|रिश्तेदार|rishtedar
+theft stolen steal|चोरी|chori
+weapon weapons|हथियार शस्त्र|hathiyar
+fight violence|झगड़ा हिंसा मारपीट|jhagda ladai marpit
+compensation|मुआवजा क्षतिपूर्ति|muavza
+claim claims|दावा क्लेम|daawa claim
+contract agreement|अनुबंध समझौता|contract agreement
+tenant tenants|किरायेदार किराएदार|kirayedar tenant
+property|संपत्ति|sampatti property
+pension retirement|पेंशन सेवानिवृत्ति|pension retirement
+overtime|ओवरटाइम|overtime
+resign resignation|इस्तीफा त्यागपत्र|istifa resign
+objective objectives aim goal|उद्देश्य लक्ष्य|uddeshya lakshya
+height|ऊंचाई|unchai height
+power watt watts|पावर वाट|watt power
+battery batteries|बैटरी|battery
+filter filters|फिल्टर|filter
+leak leakage|रिसाव लीक|leak
+safety safe precautions|सुरक्षित सावधानियां|safety surakshit
+instruction instructions guidelines|निर्देश|nirdesh instructions
+procedure process steps|प्रक्रिया|prakriya process
+condition conditions terms|शर्त शर्तें|shart sharten
+approval approve approved|स्वीकृति मंजूरी मंजूर|manjuri manzoori approval
+consent|सहमति|sahmati consent
+copy copies duplicate|प्रति प्रतिलिपि डुप्लीकेट|copy duplicate
+attested verified verification|सत्यापित सत्यापन|attested verification
+form forms|फॉर्म प्रपत्र|form
+download|डाउनलोड|download
+password|पासवर्ड|password
+
+# Small words, used to turn typed Hindi into real Hindi: the Hindi word, then the ways people type it.
+@small
+है hai h he hy hei
+हैं hain
+क्या kya kia
+कब kab kb
+कहाँ kahan kaha kha kahaan
+कैसे kaise kese
+कितना kitna ketna
+कितनी kitni ketni
+कितने kitne ketne
+कौन kaun kon
+कौन-सा kaunsa konsa
+कौन-सी kaunsi konsi
+कौन-से kaunse konse
+क्यों kyun kyu kyon
+किस kis
+किसको kisko
+किसे kise
+किसने kisne
+किसका kiska
+किसकी kiski
+किसके kiske
+में me mein
+मैं mai main
+का ka
+की ki
+के ke
+को ko
+से se
+पर par pe
+तक tak tk
+और aur
+या ya
+भी bhi
+ही hi
+तो to toh
+ना na
+नहीं nahi nahin nhi
+बिना bina
+बाद baad bad
+पहले pehle pahle phle
+साथ saath sath
+लिए liye lie
+बारे bare baare
+अंदर andar ander
+बाहर bahar baahar
+ऊपर upar
+नीचे niche neeche
+कर kar kr
+करना karna krna
+करनी karni krni
+करने karne krne
+करे kare kre
+करें karen karein
+करते karte krte
+करता karta krta
+करती karti krti
+करेंगे karenge krenge
+करेगा karega krega
+करूँ karu karun kru
+किया kiya
+किए kiye
+सकता sakta skta
+सकते sakte skte
+सकती sakti skti
+हो ho
+होगा hoga hga
+होगी hogi
+होंगे honge
+होता hota
+होती hoti
+होते hote
+हुआ hua
+हुई hui
+हुए hue
+होना hona
+होने hone
+था tha
+थी thi
+मिल mil
+मिलता milta
+मिलती milti
+मिलते milte
+मिलेगा milega
+मिलेगी milegi
+मिलेंगे milenge
+मिलना milna
+मिलने milne
+मिला mila
+मिली mili
+मिले mile
+लगता lagta
+लगती lagti
+लगते lagte
+लगेगा lagega
+लगेगी lagegi
+लगेंगे lagenge
+देना dena
+देनी deni
+देने dene
+देते dete
+देता deta
+देती deti
+दिया diya
+दिए diye
+देंगे denge
+देगा dega
+लेना lena
+लेनी leni
+लेने lene
+लेते lete
+ले le
+लिया liya
+लेंगे lenge
+जा ja
+जाना jana jaana
+जाने jane jaane
+जाता jata jaata
+जाते jate jaate
+जाएगा jayega jaayega jaega
+जाएगी jayegi jaayegi
+जाएंगे jayenge jaenge
+गया gaya gya
+गई gayi gyi gai
+गए gaye gye
+आना aana ana
+आने aane
+आता aata
+आती aati
+आते aate
+आएगा aayega ayega
+आएगी aayegi ayegi
+आया aaya
+रह reh rah rh
+रहना rehna rahna rhna
+रहने rehne rahne
+रहते rehte rahte
+रहता rehta rahta
+रहती rehti rahti
+रहेगा rahega
+रहेंगे rahenge
+रहा raha rha
+रहे rahe rhe
+रही rahi rhi
+रहूँ rahu rahun
+रखना rakhna rkhna
+रखने rakhne
+रख rakh rkh
+रखें rakhe rakhein
+चाहिए chahiye chahie chaiye chahie
+जरूरी zaroori jaruri zaruri jaroori
+ज्यादा zyada jyada jyda
+कम kam
+बहुत bahut bohot bhot
+सब sab
+सभी sabhi
+कोई koi
+कुछ kuch kuchh
+हर har
+दोनों dono
+एक ek
+मुझे mujhe muje mjhe
+मेरा mera
+मेरी meri
+मेरे mere
+हम hum ham
+हमें hume hamein humein
+आप aap
+आपका aapka apka
+अपना apna
+अपनी apni
+अपने apne
+यह yeh ye
+वह woh wo vo
+इस is
+उस us
+इसका iska
+उसका uska
+यहाँ yahan yaha
+वहाँ wahan waha
+जब jab
+तब tab
+अगर agar
+यदि yadi
+लेकिन lekin
+जो jo
+बताओ batao btao
+बताइए bataye bataiye btaye btaiye
+वाला wala vala
+वाली wali vali
+वाले wale vale
+आज aaj
+कल kal
+अब ab
+अभी abhi
+फिर phir fir
+बार baar bar
+नंबर number nambar no
+सुविधा suvidha
+हूँ hu hun hoon
+जानकारी jankari jaankari
+संख्या sankhya

@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f3f5f8">
+<title>Panna: answers from your PDFs, with the page</title>
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/anek-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg hidden>
+  <symbol id="i-file" viewBox="0 0 20 20"><path d="M5 2.75h6.5L15.5 7v10.25h-10.5zM11.25 2.75V7.25h4.25"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 20 20"><path d="M10 4v12M4 10h12"/></symbol>
+  <symbol id="i-bin" viewBox="0 0 20 20"><path d="M3.5 5.5h13M8 5.5v-2h4v2M5.25 5.5l.75 11h8l.75-11M8.5 8.75v4.75M11.5 8.75v4.75"/></symbol>
+  <symbol id="i-close" viewBox="0 0 20 20"><path d="m5 5 10 10M15 5 5 15"/></symbol>
+  <symbol id="i-prev" viewBox="0 0 20 20"><path d="m12 4.5-5.5 5.5 5.5 5.5"/></symbol>
+  <symbol id="i-next" viewBox="0 0 20 20"><path d="m8 4.5 5.5 5.5-5.5 5.5"/></symbol>
+  <symbol id="i-send" viewBox="0 0 20 20"><path d="M10 16V4.5M5 9.25 10 4.25l5 5"/></symbol>
+  <symbol id="i-zoom" viewBox="0 0 20 20"><path d="M8.75 14a5.25 5.25 0 1 0 0-10.5 5.25 5.25 0 0 0 0 10.5ZM12.75 12.75 17 17M8.75 6.75v4M6.75 8.75h4"/></symbol>
+</svg>
+
+<main id="door" class="door" hidden>
+  <div class="door-text">
+    <p class="mark">Panna</p>
+    <h1>Ask your PDFs. See the exact page.</h1>
+    <p>Upload a prospectus, price list or rule book. Ask in Hindi, English or Hinglish, and check every answer on the page it came from.</p>
+    <figure class="sample" aria-label="Example with sample data">
+      <p class="sample-q">hostel ki fees kitni hai?</p>
+      <p class="sample-line">Rooms are given in order of merit. <mark>The hostel fee is Rs 42,000 per year, including mess charges.</mark> Gates close at 9 pm.</p>
+      <figcaption>Sample prospectus, page 2</figcaption>
+    </figure>
+  </div>
+  <form id="auth" class="auth" novalidate>
+    <h2 id="auth-title">Log in</h2>
+    <label for="email">Email</label>
+    <input id="email" name="email" type="email" autocomplete="username" inputmode="email" required>
+    <label for="password">Password</label>
+    <input id="password" name="password" type="password" autocomplete="current-password" required aria-describedby="password-hint">
+    <p id="password-hint" class="hint" hidden>At least 8 characters.</p>
+    <div id="code-row" hidden>
+      <label for="code">Invite code</label>
+      <input id="code" name="code" autocomplete="off">
+    </div>
+    <p id="auth-error" class="error" role="alert"></p>
+    <button class="primary" type="submit" id="auth-go">Log in</button>
+    <p class="swap"><span id="swap-text">New here?</span> <button type="button" class="link" id="swap">Create an account</button></p>
+  </form>
+</main>
+
+<div id="app" class="app" hidden>
+  <header class="top">
+    <p class="mark">Panna</p>
+    <button type="button" class="quiet only-small" id="open-docs"><svg><use href="#i-file"/></svg><span id="docs-count">PDFs</span></button>
+    <button type="button" class="quiet" id="account" aria-haspopup="menu" aria-expanded="false" popovertarget="menu">Account</button>
+    <div id="menu" popover class="menu">
+      <p id="who"></p>
+      <button type="button" id="clear">Clear questions</button>
+      <button type="button" id="logout">Log out</button>
+      <button type="button" id="remove" class="danger">Delete account</button>
+    </div>
+  </header>
+
+  <aside id="docs" class="docs" aria-label="Your PDFs">
+    <div class="docs-head">
+      <h2>Your PDFs</h2>
+      <button type="button" class="icon only-small" id="close-docs" aria-label="Close PDF list"><svg><use href="#i-close"/></svg></button>
+    </div>
+    <button type="button" class="add" id="add"><svg><use href="#i-plus"/></svg>Add PDFs</button>
+    <input type="file" id="files" accept="application/pdf,.pdf" multiple hidden>
+    <div id="doc-errors" role="alert"></div>
+    <ul id="doc-list"></ul>
+    <p class="hint" id="limits"></p>
+  </aside>
+
+  <section class="talk" aria-label="Questions and answers">
+    <div id="log" class="log" tabindex="-1">
+      <div id="empty" class="empty"></div>
+      <ol id="turns" aria-live="polite"></ol>
+    </div>
+    <form id="ask" class="ask">
+      <label for="q" class="sr">Your question</label>
+      <textarea id="q" rows="1" maxlength="600" placeholder="Ask in Hindi, English or Hinglish"></textarea>
+      <button type="submit" class="send" id="send" aria-label="Ask"><svg><use href="#i-send"/></svg></button>
+      <p id="scope" class="hint"></p>
+    </form>
+  </section>
+
+  <section id="page" class="page" aria-label="PDF page" hidden>
+    <div class="page-bar">
+      <div class="page-name"><strong id="page-title"></strong><span id="page-count"></span></div>
+      <button type="button" class="icon" id="prev" aria-label="Previous page"><svg><use href="#i-prev"/></svg></button>
+      <button type="button" class="icon" id="next" aria-label="Next page"><svg><use href="#i-next"/></svg></button>
+      <button type="button" class="icon" id="zoom" aria-label="Larger text" aria-pressed="false"><svg><use href="#i-zoom"/></svg></button>
+      <button type="button" class="icon" id="close-page" aria-label="Close page"><svg><use href="#i-close"/></svg></button>
+    </div>
+    <div class="page-scroll" id="page-scroll" tabindex="0" aria-label="Page picture">
+      <div class="sheet" id="sheet"><img id="page-img" alt=""><div id="marks"></div></div>
+      <p id="page-error" class="error" role="alert"></p>
+    </div>
+  </section>
+  <div id="drop" class="drop" hidden><p>Drop PDFs to add them</p></div>
+</div>
+
+<dialog id="confirm" aria-labelledby="confirm-title">
+  <form method="dialog" id="confirm-form">
+    <h2 id="confirm-title"></h2>
+    <p id="confirm-text"></p>
+    <div id="confirm-pass" hidden>
+      <label for="confirm-password">Password</label>
+      <input id="confirm-password" type="password" autocomplete="current-password">
+    </div>
+    <p id="confirm-error" class="error" role="alert"></p>
+    <div class="row"><button type="button" class="quiet" id="confirm-no">Cancel</button><button class="primary danger-fill" id="confirm-yes"></button></div>
+  </form>
+</dialog>
+<noscript>Panna needs JavaScript to work.</noscript>
+<script src="app.js" type="module"></script>
+</body>
+</html>

@@ -190,6 +190,8 @@ let busy = false, turns = [];
 const TRIES = ["What is the last date to apply?", "fees kitni hai?", "छुट्टी के नियम क्या हैं?"];
 function drawEmpty() {
   const box = $("empty");
+  $("clear-chat").hidden = !turns.length;
+  $("clear-chat").disabled = busy;
   box.hidden = turns.length > 0 || busy;
   if (box.hidden) return;
   if (ready().length) {
@@ -268,6 +270,7 @@ async function ask(question) {
   try { Object.assign(t, await api("ask", { method: "POST", json: { question: t.question, docs: [...chosen], after } })); } catch (err) { t.failed = err.message; }
   t.waiting = false;
   busy = false;
+  $("clear-chat").disabled = false;
   $("turns").lastChild.replaceWith(drawTurn(t));
   drawScope();
   $("turns").lastChild.scrollIntoView({ block: "start" });
@@ -351,9 +354,9 @@ addEventListener("keydown", (e) => {
 /* ---- account ---- */
 $("menu").addEventListener("toggle", (e) => $("account").setAttribute("aria-expanded", e.newState === "open"));
 $("logout").onclick = async () => { $("menu").hidePopover(); await api("logout", { method: "POST" }).catch(() => {}); showDoor(); };
-$("clear").onclick = () => {
+$("clear").onclick = $("clear-chat").onclick = () => {
   $("menu").hidePopover();
-  sure("Clear all questions?", "Your questions and answers are removed. Your PDFs stay.", "Clear questions", async () => { await api("history", { method: "DELETE" }); turns = []; drawTurns(); });
+  sure("Clear this chat?", "Your questions and answers are removed. Your PDFs stay.", "Clear chat", async () => { await api("history", { method: "DELETE" }); turns = []; closePage(); drawTurns(); $("q").focus(); });
 };
 $("remove").onclick = () => {
   $("menu").hidePopover();

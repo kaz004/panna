@@ -179,3 +179,7 @@ dialog h2 { font-size: 21px; margin-bottom: 8px; overflow-wrap: anywhere; } dial
 @keyframes up { from { transform: translateY(32px); opacity: 0; } }
 @media (prefers-reduced-motion: reduce) { *, ::before, ::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; } }
 .keep { white-space: nowrap; }
+.ask-foot { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.ask-foot .hint { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.ask-foot .link { flex: none; font-size: 14px; }
+.ask-foot .link:disabled { opacity: .5; cursor: default; }
